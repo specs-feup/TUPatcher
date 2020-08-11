@@ -23,7 +23,7 @@ public class ExampleWorkers {
 
     public static LineStreamWorker<TUErrorData> newStoreKeyValueWorker() {
         return LineStreamWorker.newInstance("<STORE_KEY_VALUE>",
-                data -> data.set(TUErrorData.MAP_EXAMPLE, new HashMap<>()), ExampleWorkers::storeKeyValue);
+                data -> data.set(TUErrorData.MAP, new HashMap<>()), ExampleWorkers::storeKeyValue);
     }
 
     private static void storeKeyValue(LineStream lines, TUErrorData data) {
@@ -31,6 +31,6 @@ public class ExampleWorkers {
         String key = lines.nextLine();
         String value = lines.nextLine();
 
-        data.get(TUErrorData.MAP_EXAMPLE).put(key, value);
+        data.get(TUErrorData.MAP).put(key, value);
     }
 }
