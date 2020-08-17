@@ -1,5 +1,5 @@
 char * foo(X a) {
-	return a.bar.jjj();
+	return a.bar().jjj();
 }
 
 int xfs_qm_quotacheck_dqadjust(
