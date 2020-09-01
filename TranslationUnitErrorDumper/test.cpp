@@ -1,4 +1,22 @@
 //rr
+void cassttt(){
+	i =	(K)s;
+	a = (A2)s;
+	b = B(t).k;
+	if ((eee)kkkk == (aaaa *) oooo){
+		b = (CC*)cccc;
+		b = ( KKEF & )cccc;
+	}
+	switch ( ( type0)var0){
+		case CASE_VAUE:
+			return;
+	}	
+	switch (effe) {
+		case CASE_VAUE:
+			return;
+	}
+}
+
 void sttrructt(){
 	struct ooo omoo = {1,2,3};
 	struct ooo2 omoo2 = {1,2,3};
@@ -43,7 +61,9 @@ A f5() {
 }
 UJ f8(Aee ee){
 	switch (ee){
-		case EE:
+		case EE1:
+			return 0;
+		case EE2:
 			return 0;
 		default:
 			return 1;
